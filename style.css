@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #a4ac86;
+    text-align: center;
+
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.game{
+   height: 60vmin;
+   width: 60vmin;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+   gap: 1.5vmin;
+
+}
+
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    font-size: 8vmin;
+    color: #414833;
+    background-color:#dad7cd ;
+
+}
+
+#reset{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color:#333d29 ;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+
+#newGame{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color:#333d29 ;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+
+#msg{
+    color: #dad7cd ;
+    font-size: 8vmin;
+
+}
+
+#drawMsg {
+    color: #414833;
+    font-size: 8vmin;
+    font-weight: bold;
+    text-align: center;
+}
+
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+
+.hide{
+    display: none;
+}
+
+#reset:active,
+#newGame:active {
+    transform: scale(0.95);
+}
+
+
+
+
+:root {
+    --bg-color: #a4ac86;
+    --box-color: #dad7cd;
+    --text-color: #414833;
+    --button-color: #333d29;
+    --button-text: #ffffff;
+    --hover-color: #414833;
+}
+
+
+body.dark {
+    --bg-color: #0b132b;
+    --box-color: #1c2541;
+    --text-color: #e0e6f8;
+    --button-color: #3a506b;
+    --button-text: #ffffff;
+    --hover-color: #5bc0be;
+}
+
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.box {
+    background-color: var(--box-color);
+    color: var(--text-color);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+#reset,
+#newGame,
+#themeBtn {
+    background-color: var(--button-color );
+    color: var(--button-text);
+    border: none;
+    border-radius: 1rem;
+    padding: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+#reset:hover,
+#newGame:hover,
+#themeBtn:hover {
+    background-color: var(--hover-color);
+    transform: scale(1.05);
+}
+
+#msg,
+#drawMsg {
+    color: var(--text-color);
+}
+
+h1{
+    margin-bottom: 25px;
+}
